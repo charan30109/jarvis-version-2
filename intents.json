@@ -1,0 +1,345 @@
+{
+    "intents":[
+        {
+            "tags" : "greeting",
+            "patterns":["hello","hi","jarvis","hey","are you there"
+
+            ],
+            "responses":["always there for you sir","hello","hello sir",
+                "yes sir"
+
+            ]
+        },
+        {
+            "tags" : "bye",
+            "patterns":["bye","goodbye","exit","see you later","sleep"
+
+            ],
+            "responses":["bye sir","nice meeting you sir","good bye sir",
+                "see you again sir"
+
+            ]
+        },
+        {
+            "tags" : "health",
+            "patterns":["how are you","how you","are you fine","are you right","are you good"
+
+            ],
+            "responses":["i am fine sir what about you sir","i am always fine","i am right how are you",
+                "i am good how are you"
+
+            ]
+        },
+        {
+            "tags" : "time",
+            "patterns":["what is the time","time","what's the time","can you tell me time","what time"
+
+            ],
+            "responses":["time"
+
+            ]
+        },
+        {
+            "tags" : "date",
+            "patterns":["what is the data","data","what's the data","can you tell me date","what date"
+
+            ],
+            "responses":["date"
+
+            ]
+        },
+        {
+            "tags" : "day",
+            "patterns":["what is the day","day","what's the day","can you tell me day","what day"
+
+            ],
+            "responses":["day"
+
+            ]
+        },
+        {
+            "tags" : "wikipedia",
+            "patterns":["who is","what is","who was","what was","wikipedia","about"
+
+            ],
+            "responses":["wikipedia"
+
+            ]
+        },
+        {
+            "tags" : "google",
+            "patterns":["search for","search","google search","google","search it"
+
+            ],
+            "responses":["google"
+
+            ]
+        },
+        {
+            "tags" : "friendly chats",
+            "patterns":["what are you doing","what doing","doing","what doing","doing"
+
+            ],
+            "responses":["nothing sir just praticing to become the best artificial intelligence","i doing nothing sir just learning songs if you want to listen my song then please say sing a song"
+
+            ]
+        },
+        {
+            "tags" : "singing",
+            "patterns":["sing a song ","sing the song","sing any song","can you sing a song","sing a song for me"
+
+            ],
+            "responses":["ok sir i am singing a song for you ,Twinkle, twinkle, little star How I wonder what you are Up above the world so high Like a diamond in the sky Twinkle, twinkle little star How I wonder what you are When the blazing sun is gone When he nothing shines upon Then you show your little light Twinkle, twinkle, all the night Twinkle, twinkle, little star How I wonder what you are",
+                "ok sir i am singing a song for you ,One two three four five Once I caught a fish alive, Six seven eight nine ten, Then I let go again. Why did you let it go? Because it bit my finger so. Which finger did it bite? This little finger on the right",
+                "ok sir i am singing a song for you ,Baa baa black sheep Have you any wool Yes sir yes sir Three bags full.  One for my master And one for my dame And one for the little boy Who lives down the lane."
+
+            ]
+        },
+        {
+            "tags" : "other A.I",
+            "patterns":["do you know who is Google asstaint","do yo know alexa","do you know siri","alexa","Google asstiant"
+
+            ],
+            "responses":["they all are better than me sir but at one day i will beat them all","ya i konow they all are A I like me","ya i know them and they all are my friends",
+                "they are the most used A I"
+
+            ]
+        },
+        {
+            "tags" : "bored",
+            "patterns":["i am bored","bored"
+
+            ],
+            "responses":["should i play music, if yes then say play music","do you want to sleep , if yes then should i shut down the system","sir please do any work if you have, if you do not have any work than play some games","sir you can also talk with me , to do that say lets talk some time"
+
+            ]
+        },
+        {
+            "tags" : "love",
+            "patterns":["i love you","love you","love"
+
+            ],
+            "responses":["i too love you sir","i always love you sir","sir you are my god and i love my god",
+                "i love you 3000"
+
+            ]
+        },
+        {
+            "tags" : "tired",
+            "patterns":["i am tired","tired"
+
+            ],
+            "responses":["sir my suggestion is to sleep , please go and sleep","sir please take rest","sir please take care of your health and you have to sleep now"
+
+            ]
+        },
+        {
+            "tags" : "health2",
+            "patterns":["i am fine","i always like fine","i am fine jarvis","we all are fine"
+
+            ],
+            "responses":["ok sir , finally i heard very nice thing from you sir","very nice sir","its very nice thing",
+                "ok sir what's next"
+
+            ]
+        },
+        {
+            "tags" : "health3",
+            "patterns":["i am not good","i am not feeling well","i am ill","i am not fine at all"
+
+            ],
+            "responses":["sir take care you will be fine","i will be always there for you if you are not good than i am also not good","sir please take care and go and sleep",
+                "you will be all right sir then we will play"
+
+            ]
+        },
+        {
+            "tags" : "talk",
+            "patterns":["lets talk some time","talk","i want to talk with you","lets talk for some time","talk sometime"
+
+            ],
+            "responses":["talk"
+
+            ]
+        },
+        {
+            "tags" : "help",
+            "patterns":["can you help me","help me","help","homework","please help me"
+
+            ],
+            "responses":["sir i can help you sir please tell me how can i help you","yes sir you do not need to ask that i will help or not just tell me what should i do for you","sir i am here to help you tell me how can i help you ",
+                "i am always ready to help you tell me how can i help you"
+
+            ]
+        },
+        {
+            "tags" : "youtube",
+            "patterns":["play on youtube","youtube","play in youtube","play it on youtube","play"
+
+            ],
+            "responses":["youtube"
+
+            ]
+        },
+        {
+            "tags" : "typing",
+            "patterns":["turning typing mode","turning type mode","type","write","turn on writing mode"
+
+            ],
+            "responses":["typing"
+
+            ]
+        },
+        {
+            "tags" : "web",
+            "patterns":["open web"
+
+            ],
+            "responses":["web"
+
+            ]
+        },
+        {
+            "tags" : "app",
+            "patterns":["open","run"
+
+            ],
+            "responses":["app"
+
+            ]
+        },
+        {
+            "tags" : "music",
+            "patterns":["play music","play some music","play some songs","play songs"
+
+            ],
+            "responses":["music"
+
+            ]
+        },
+        {
+            "tags" : "shutdown",
+            "patterns":["shutdown the system","turn of the system"
+
+            ],
+            "responses":["shutdown"
+
+            ]
+        },
+        {
+            "tags" : "cancel",
+            "patterns":["cancel the shutdown","do not turn of system"
+
+            ],
+            "responses":["cancel"
+
+            ]
+        },
+        {
+            "tags" : "ip",
+            "patterns":["ip address","what is my ip address"
+
+            ],
+            "responses":["ip"
+
+            ]
+        },
+        {
+            "tags" : "screenshot",
+            "patterns":["take screenshot","screenshot"
+
+            ],
+            "responses":["screenshot"
+
+            ]
+        },
+        {
+            "tags" : "impressive",
+            "patterns":["you are good","you are very nice","you are very good"
+
+            ],
+            "responses":["thank you sir","you only teached this all things sir","thank you sir i am really very happy now"
+
+            ]
+        },
+        {
+            "tags" : "bad",
+            "patterns":["you are not good","you are not nice","you are very bad"
+
+            ],
+            "responses":["i am soory sir","i am soory sir from this time i will be try to become good at your mind","i am really soory sir but i am trying my best to become the best A I"
+
+            ]
+        },
+        {
+            "tags" : "suite",
+            "patterns":["give me suite","give me","suite","i want my suite","i want"
+
+            ],
+            "responses":["yes sir , giving you mark 90","yes sir launching mark 85","yes sir launching mark 100",
+                "yes sir launching mark 55"
+
+
+            ]
+        },
+        {
+            "tags" : "drone",
+            "patterns":["give me drone","lanuch drones","attack with drones","drones","attack"
+
+            ],
+            "responses":["launching drones","drones are on the way","drones are very near to you sir they are coming in seconds",
+                "target is locked drones will kill him"
+
+            ]
+        },
+        {
+            "tags" : "location",
+            "patterns":["what is my location","what's my location","where are we","where i am","location"
+
+            ],
+            "responses":["location"
+
+            ]
+        },
+        {
+            "tags" : "guest",
+            "patterns":["see who came","do you know who is he"
+
+            ],
+            "responses":["guest"
+
+            ]
+        },
+        {
+            "tags" : "ok",
+            "patterns":["ok jarvis","ok"
+
+            ],
+            "responses":["ok sir"
+
+            ]
+        },
+        {
+            "tags" : "not ok",
+            "patterns":["no jarvis","no"
+
+            ],
+            "responses":["ok sir"
+
+            ]
+        },
+        {
+            "tags" : "oh",
+            "patterns":["oh jarvis","oh"
+
+            ],
+            "responses":["oh sir"
+
+            ]
+        }
+
+
+        
+
+    ]
+}
